@@ -1,7 +1,7 @@
 dev tun
 proto udp
 
-# Ставим реальный IP сервера OpenVPN
+#Ставим реальный IP сервера OpenVPN
 remote 192.168.0.54 1194
 
 client
